@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+      rel="stylesheet"
+    />
+    <link
+      rel="shortcut icon"
+      href="https://cdn.vectorstock.com/i/1000v/03/38/letter-q-sign-design-template-element-black-icon-vector-13370338.jpg"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+
+    <title>Quiz App</title>
+  </head>
+  <body>
+    <section class="start ">
+      <img
+        class="hero-image"
+        src="assets/images/quiz-time.svg"
+        alt="Quiz Time"
+      />
+      <button class="start-btn">Start Now >>></button>
+      <p class="high-score-text hidden">
+        Highest Score: <span class="high-score-number"></span>
+      </p>
+    </section>
+    <section class="quiz hidden">
+      <header class="quiz-header">
+        <img
+          class="quiz-time-logo"
+          src="assets/images/quiz-time-logo.svg"
+          alt="Quiz Time Logo"
+        />
+        <img
+          class="music-on-icon"
+          src="assets/images/music-on-icon.svg"
+          alt="Music On Icon"
+        />
+        <img
+          class="music-off-icon"
+          src="assets/images/music-off-icon.svg"
+          alt="Music Off Icon"
+        />
+      </header>
+      <div class="question-box">
+        <div class="question-number-box">
+          <span class="question-number"></span>
+        </div>
+        <div class="question">
+          <p class="question-text"></p>
+        </div>
+        <div class="timer"><span class="timer-text"></span></div>
+      </div>
+      <div class="options-container">
+        <button class="option">
+          <p class="option-text"></p>
+          <span class="you-chose-label hidden">You chose</span>
+        </button>
+        <button class="option">
+          <p class="option-text"></p>
+          <span class="you-chose-label hidden">You chose</span>
+        </button>
+        <button class="option">
+          <p class="option-text"></p>
+          <span class="you-chose-label hidden">You chose</span>
+        </button>
+        <button class="option">
+          <p class="option-text"></p>
+          <span class="you-chose-label hidden">You chose</span>
+        </button>
+      </div>
+      <div class="quiz-footer"><button>Next ></button></div>
+      <audio
+        class="bg-music"
+        src="assets/audios/background-music.mp3"
+        loop
+        autoplay
+      ></audio>
+      <audio
+        class="correct-sound"
+        src="assets/audios/correct-answer-sound.mp3"
+      ></audio>
+      <audio
+        class="wrong-sound"
+        src="assets/audios/wrong-answer-sound.mp3"
+      ></audio>
+    </section>
+    <section class="result hidden">
+      <div class="head">
+        <img src="assets/images/quiz-time-logo.svg" alt="Quiz Time Logo" />
+        <h1>Result</h1>
+      </div>
+      <div class="score">
+        <div class="score-bar">
+          <div class="value"></div>
+        </div>
+        <p></p>
+      </div>
+      <div class="retry">
+        <p></p>
+        <button class="retry-btn"><<< Retry</button>
+      </div>
+      <div class="share">
+        <p>Share your score:</p>
+        <div class="social-media">
+          <img src="assets/images/linkedIn-icon.svg" alt="LinkedIn Icon" />
+          <img src="assets/images/twitter-icon.svg" alt="Twitter Icon" />
+          <img src="assets/images/instagram-icon.svg" alt="Instagram Icon" />
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
